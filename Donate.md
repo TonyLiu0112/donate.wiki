@@ -18,4 +18,4 @@ If this plugin helps you, you can buy the author a cup of coffee as encouragemen
 
 ## Buy me a coffe
 
-[Buy coffe!](https://www.buymeacoffee.com/tonyliu011t)]
+[Buy coffe!](https://www.buymeacoffee.com/tonyliu011t)
