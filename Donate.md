@@ -1,5 +1,3 @@
-# Donate
-
 If this plugin helps you, you can buy the author a cup of coffee as encouragement, your encouragement is the biggest motivation for the author to improve
 
 ❤️❤️❤️❤️❤️❤️
